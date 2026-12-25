@@ -14,6 +14,14 @@
       {% endfor %}
     </nav>
   </header>
+  <script>
+    // Reveal the selected tab without moving the page away from a deep link.
+    const mainTabs = document.querySelector("header nav");
+    const selectedTab = mainTabs.querySelector("[aria-current]");
+    if (selectedTab && mainTabs.scrollWidth > mainTabs.clientWidth) {
+      mainTabs.scrollLeft = selectedTab.offsetLeft - (mainTabs.clientWidth - selectedTab.offsetWidth) / 2;
+    }
+  </script>
   <main>
     {% if page.heading %}<h1>{{ page.heading }}</h1>{% endif %}
     {{ content }}

@@ -273,3 +273,38 @@ body.profile {
 .profile .room-link, #room button { display:inline-block; color:white; background:var(--accent); border:0; border-radius:4px; padding:10px 16px; cursor:pointer; text-decoration:none; }
 #room-results { margin-top:20px; border-left:3px solid var(--accent); padding:16px; background:#faf7f8; }
 #room-results p:last-child { margin:0; }
+
+/* Keep only the navigation row pinned on small screens. */
+@media screen and (max-width:760px) {
+  .profile > header { display:contents; }
+  .profile > header .monogram { display:block; margin-bottom:8px; }
+  .profile > header nav {
+    position:sticky;
+    top:0;
+    z-index:20;
+    margin-inline:-5vw;
+    padding-inline:5vw;
+    background:#fff;
+    border-bottom:1px solid var(--rule);
+    flex-wrap:nowrap;
+    gap:0;
+    overflow-x:auto;
+    scrollbar-width:thin;
+    scrollbar-color:var(--rule) transparent;
+  }
+  .profile > header nav a {
+    flex:none;
+    padding:12px 10px;
+    white-space:nowrap;
+    color:var(--ink);
+    border-bottom:3px solid transparent;
+    line-height:1.4;
+  }
+  .profile > header nav a[aria-current] {
+    color:var(--accent);
+    border-color:currentColor;
+    text-decoration:none;
+  }
+  .profile > header nav a:focus-visible { outline-offset:-4px; }
+  .profile :is(main,footer) :is([id],:focus) { scroll-margin-top:5rem; }
+}
