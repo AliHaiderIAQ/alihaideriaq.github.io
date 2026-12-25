@@ -11,9 +11,9 @@ title                    : "Muhammad Ali Haider"
 title_separator          : "-"
 name                     : &name "Muhammad Ali Haider"
 description              : &description "M.Sc. in Occupational & Environmental Health | Chemical Engineer | Indoor Air Quality, ML & AI Safety"
-url                      : https://engineeralihaider751.github.io # Update to your GitHub Pages URL (e.g., https://<username>.github.io)
+url                      : https://alihaideriaq.github.io # Update to your GitHub Pages URL (e.g., https://<username>.github.io)
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "engineeralihaider751/engineeralihaider751.github.io" # e.g. "<username>/<username>.github.io"
+repository               : "AliHaiderIAQ/alihaideriaq.github.io" # e.g. "<username>/<username>.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
