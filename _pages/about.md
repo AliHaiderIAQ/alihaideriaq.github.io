@@ -34,10 +34,10 @@ redirect_from:
   <h2>Research interests</h2>
   <div>
     <ul class="interests">
-      <li>Building information modelling (BIM), simulation, sensing and digital twins</li>
-      <li>Indoor and outdoor air quality, thermal comfort, human exposure and health</li>
-      <li>Building energy use and heating, ventilation and air conditioning (HVAC) systems</li>
-      <li>Applications of artificial intelligence and control in the built environment</li>
+      <li>Predicting classroom air quality from outdoor pollution and weather data using machine learning</li>
+      <li>Assessing how time spent in different hotel spaces affects exposure to fine particles and formaldehyde</li>
+      <li>Combining 3D building models with sensor data to develop digital twins that track how pollutants move between rooms</li>
+      <li>Testing ventilation and filtration strategies that reduce exposure while maintaining thermal comfort and limiting energy use</li>
     </ul>
     <nav class="research-links" aria-label="Academic profile">
       <a href="{{ site.baseurl }}/education/">Education</a>
