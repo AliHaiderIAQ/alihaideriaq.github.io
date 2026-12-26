@@ -60,7 +60,14 @@ permalink: /publications/
         <a href="{{ site.baseurl }}/images/iaqi/environmentasia-18-3.png"><img src="{{ site.baseurl }}/images/iaqi/environmentasia-18-3.png" width="524" height="350" alt="Front and back covers of EnvironmentAsia, volume 18, issue 3, featuring a globe centred on Asia" loading="lazy"></a>
         <figcaption><small><em>EnvironmentAsia</em>, volume 18, issue 3 &middot; September 2025</small></figcaption>
       </figure>
-      <h4>Results and neural networks</h4>
+      <h4>Results</h4>
+      <ul class="pub-highlights">
+        <li><strong>Prediction error.</strong> Across the four classrooms, the neural network predicted the indoor air quality index (IAQI) with a mean absolute percentage error (MAPE) of 0.21% to 0.64%.</li>
+        <li><strong>Outdoor pollutants.</strong> Pearson analysis found significant correlations between IAQI and outdoor concentrations of fine particles (PM<sub>2.5</sub>), carbon monoxide (CO) and nitrogen oxides (NO<sub>x</sub>). The predictors varied by room.</li>
+      </ul>
+      <h4>Conclusion</h4>
+      <p>Outdoor measurements helped estimate indoor air quality accurately in the four classrooms studied. Because the predictors varied by room, testing the model in new classrooms would help establish how well it generalises.</p>
+      <h4>Pollutant concentrations and neural network models</h4>
       <div class="study-figures">
         <figure><a href="{{ site.baseurl }}/images/iaqi/pollutants.png"><img src="{{ site.baseurl }}/images/iaqi/pollutants.png" alt="Box plots comparing indoor and outdoor PM1, PM2.5, PM10, carbon monoxide, ozone and nitrogen oxides." loading="lazy"></a><figcaption>Indoor and outdoor concentrations of six pollutants.</figcaption></figure>
         <figure><a href="{{ site.baseurl }}/images/iaqi/networks.png"><img src="{{ site.baseurl }}/images/iaqi/networks.png" alt="Four neural networks with different environmental inputs and hidden layers, each predicting IAQI." loading="lazy"></a><figcaption>Four neural network architectures evaluated for IAQI prediction.</figcaption></figure>
