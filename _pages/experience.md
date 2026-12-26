@@ -45,7 +45,7 @@ heading: Experience
     <div class="exp-inst">
       <span class="exp-uni">Etimaad Engineering Ltd</span>, Karachi, Pakistan
     </div>
-    <div class="exp-date">25 Jan 2021 to 25 Sep 2022</div>
+    <div class="exp-date">25 Jan 2022 to 25 Sep 2022</div>
     <div>
       <strong>Project:</strong> Production of Hydrogen Peroxide (H<sub>2</sub>O<sub>2</sub>)<br><strong>Client:</strong> Engro Polymer &amp; Chemical Limited
     </div>
