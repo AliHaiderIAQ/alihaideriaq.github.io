@@ -33,11 +33,11 @@ redirect_from:
 <section>
   <h2>Research interests</h2>
   <div>
-    <p>For my PhD, I want to study how buildings affect the air people breathe and how to reduce exposure without increasing energy use. Three questions guide my interests.</p>
     <ul class="interests">
-      <li>How do outdoor pollution, building materials and everyday activities shape indoor air chemistry?</li>
-      <li>How does exposure vary as people move between homes, schools and workplaces, and how well can sensors and models capture those differences?</li>
-      <li>When do ventilation, filtration and source control work best across different climates and building types?</li>
+      <li>Building information modelling (BIM), simulation, sensing and digital twins</li>
+      <li>Indoor and outdoor air quality, thermal comfort, human exposure and health</li>
+      <li>Building energy use and heating, ventilation and air conditioning (HVAC) systems</li>
+      <li>Applications of artificial intelligence and control in the built environment</li>
     </ul>
     <nav class="research-links" aria-label="Academic profile">
       <a href="{{ site.baseurl }}/education/">Education</a>
